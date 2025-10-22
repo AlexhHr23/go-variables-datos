@@ -2,24 +2,38 @@ package main
 
 import (
 	"fmt"
-	"strconv"
+	// "strconv"
 
 	"rsc.io/quote"
 )
 
 func main() {
 	fmt.Println("Hola mundo")
-	fmt.Println(quote.Hello())
+	fmt.Println(quote.Go())
 
-	s := "100"
+	var name string
+	var age int
 
-	i, _ := strconv.Atoi(s)
+	fmt.Print("Ingrese su nombre: ")
+	fmt.Scanln(&name)
 
-	fmt.Println(i + i)
+	fmt.Print("Ingrese su edad: ")
+	fmt.Scanln(&age)
 
-	n := 42
-	s = strconv.Itoa(n)
+	fmt.Printf("Hola, me llamo %s y tengo %d años. \n", name, age)
 
-	fmt.Println(s + s)
+	fmt.Printf("El tipo de name es: %T\n", name)
+	fmt.Printf("El tipo de age es: %T\n", age)
+
+	// s := "100"
+
+	// i, _ := strconv.Atoi(s)
+
+	// fmt.Println(i + i)
+
+	// n := 42
+	// s = strconv.Itoa(n)
+
+	// fmt.Println(s + s)
 
 }
