@@ -2,6 +2,8 @@ package main
 
 import (
 	"fmt"
+	"math"
+
 	// "strconv"
 
 	"rsc.io/quote"
@@ -11,19 +13,32 @@ func main() {
 	fmt.Println("Hola mundo")
 	fmt.Println(quote.Go())
 
-	var name string
-	var age int
+	//!! Operadores aritmeticos
+	a := 10
 
-	fmt.Print("Ingrese su nombre: ")
-	fmt.Scanln(&name)
+	//a = a + 5
+	a += 5
 
-	fmt.Print("Ingrese su edad: ")
-	fmt.Scanln(&age)
+	fmt.Print(a)
+	fmt.Println(math.E)
+	fmt.Println(math.Cbrt(27))
 
-	fmt.Printf("Hola, me llamo %s y tengo %d años. \n", name, age)
+	//!! paquete fmt
+	// var name string
+	// var age int
 
-	fmt.Printf("El tipo de name es: %T\n", name)
-	fmt.Printf("El tipo de age es: %T\n", age)
+	// fmt.Print("Ingrese su nombre: ")
+	// fmt.Scanln(&name)
+
+	// fmt.Print("Ingrese su edad: ")
+	// fmt.Scanln(&age)
+
+	// fmt.Printf("Hola, me llamo %s y tengo %d años. \n", name, age)
+
+	// fmt.Printf("El tipo de name es: %T\n", name)
+	// fmt.Printf("El tipo de age es: %T\n", age)
+
+	//!!conversion de tipos
 
 	// s := "100"
 
