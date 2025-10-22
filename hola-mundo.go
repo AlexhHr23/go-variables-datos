@@ -13,15 +13,31 @@ func main() {
 	fmt.Println("Hola mundo")
 	fmt.Println(quote.Go())
 
+	//! Ejercicio Calcule el area y el perimetro de un triangulo
+	var base, altura float64
+	const precision = 2
+
+	fmt.Println("Programa para calcular el area y el perimetro de un triangulo")
+	fmt.Println("Ingrese la base: ")
+	fmt.Scanln(&base)
+	fmt.Println("Ingrese la altura: ")
+	fmt.Scanln(&altura)
+
+	area := (base * altura) / 2
+	hipotenusa := math.Sqrt(math.Pow(base, 2) + math.Pow(altura, 2))
+	perimetro := base + altura + hipotenusa
+
+	fmt.Printf("El area del triangulo es: %.*f \n", precision, area)
+	fmt.Printf("El perimetro del triangulo es: %.*f  \n", precision, perimetro)
+
 	//!! Operadores aritmeticos
-	a := 10
+	// a := 10
 
-	//a = a + 5
-	a += 5
+	// a += 5
 
-	fmt.Print(a)
-	fmt.Println(math.E)
-	fmt.Println(math.Cbrt(27))
+	// fmt.Print(a)
+	// fmt.Println(math.E)
+	// fmt.Println(math.Cbrt(27))
 
 	//!! paquete fmt
 	// var name string
